@@ -1,0 +1,13 @@
+[package]
+name = "ansii"
+version = "1.0.0"
+edition = "2021"
+description = "Convert images to styled ANSI/ASCII art for terminals and READMEs"
+
+[dependencies]
+image = "0.25"
+clap = { version = "4", features = ["derive"] }
+
+[[bin]]
+name = "ansii"
+path = "src/main.rs"
