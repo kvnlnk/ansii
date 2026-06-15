@@ -32,8 +32,8 @@ export default function Footer({ githubUrl }: FooterProps) {
             <span className="footer__separator" aria-hidden="true">|</span>
             <span className="footer__license">MIT License</span>
             <span className="footer__separator" aria-hidden="true">|</span>
-            <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="footer__link">
-              kvnlnk/ansii
+            <a href="https://kevinlingk.com" target="_blank" rel="noopener noreferrer" className="footer__link">
+              by kvnlnk
             </a>
           </div>
 
